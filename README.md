@@ -1,16 +1,17 @@
-## Hi there 👋
+<h1 align="center" style="color:#f4b6c2;">
+  🌷 Isabella 🌷
+</h1>
 
-<!--
-**p-isabella/p-isabella** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center" style="color:#d98ca3;">
+  estudante de análise e desenvolvimento de sistemas 💻 <br>
+  3º semestre • IFSP
+</p>
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <picture>
+    <source 
+      media="(prefers-color-scheme: dark)" 
+      srcset="https://github-used-languages.vercel.app/p-isabella?theme=dark">
+    <img src="https://github-used-languages.vercel.app/p-isabella">
+  </picture>
+</p>
